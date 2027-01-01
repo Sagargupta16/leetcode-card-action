@@ -18,7 +18,6 @@ CI (`.github/workflows/ci.yml`) has `lint`, `test` and `action`, the only job th
 ## Not visible in the code
 
 - A release is: merge the PR, tag `vX.Y.Z` on the merge commit, move `v1` to it (`git tag -f -a v1 -m v1 <sha>`, `git push -f origin v1`), publish the GitHub release from the CHANGELOG entry, then copy `leetcode_card.py` into `Sagargupta16/Sagargupta16/scripts/vendor/` and record the revision in its README.
-- 1.3.0 (the `style` and `layout` inputs) is merged but not released (checked 2026-12-29: newest release v1.2.0), so `@v1` does not have those inputs yet although README shows them.
 - The profile README does not `uses:` this action: it imports an unmodified copy of `leetcode_card.py` from that vendor folder, so a card change reaches it only when the file is copied there again.
 - `ruff` and `pytest` are pinned inline in `ci.yml`, which Renovate does not read. Bump them by hand after `uvx ruff@<new> check .` passes. There is no `ruff.toml` on purpose, so the full default rule set applies.
 - `action.yml` installs Python 3.15 while the `test` job stops at 3.14.
