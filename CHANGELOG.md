@@ -85,7 +85,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 [1.3.0]: https://github.com/Sagargupta16/leetcode-card-action/releases/tag/v1.3.0
 [1.2.0]: https://github.com/Sagargupta16/leetcode-card-action/releases/tag/v1.2.0
-[1.1.0]: https://github.com/Sagargupta16/leetcode-card-action/releases/tag/v1.1.0
-[1.0.2]: https://github.com/Sagargupta16/leetcode-card-action/releases/tag/v1.0.2
+[1.1.0]: https://github.com/Sagargupta16/leetcode-card-action/compare/59250de...4302b03
+[1.0.2]: https://github.com/Sagargupta16/leetcode-card-action/compare/v1.0.1...59250de
 [1.0.1]: https://github.com/Sagargupta16/leetcode-card-action/releases/tag/v1.0.1
 [1.0.0]: https://github.com/Sagargupta16/leetcode-card-action/releases/tag/v1.0.0
